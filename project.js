@@ -131,6 +131,7 @@ const PROJECTS = {
   "ribkas-portfolio": {
     name: "Ribka's portfolio", role: "Product designer", forWho: "Ribka, a computer science student", type: "Portfolio site · Web",
     timeline: "2 weeks", team: "Me designing, Ribka building",
+    live: { label: "View live site", url: "https://ribka-portofolio-t7fh.vercel.app/" },
     chapters: [
       { title: "Ribka’s portfolio", big: true,
         body: ["A portfolio site for my sister, a third-year computer science student who needs it for internship applications. I designed it and set up the Figma file for handoff. Ribka built it herself in React.",
@@ -225,7 +226,7 @@ chapters.forEach((c, i) => {
   sec.innerHTML = `<div class="chapter__in">
     <div class="text">
       <div class="pill"><img src="assets/chapter-blob.svg" alt="">${c.first ? `<h1>${c.title}</h1>` : `<h2>${c.title}</h2>`}</div>
-      ${[].concat(c.body).map(t => `<p>${t}</p>`).join("")}${facts}
+      ${[].concat(c.body).map(t => `<p>${t}</p>`).join("")}${facts}${c.first && p.live ? `<div class="actions"><a class="cta cta--ghost" href="${p.live.url}" target="_blank" rel="noopener">${p.live.label} \u2197</a></div>` : ""}${i === p.chapters.length - 1 ? `<div class="actions"><a class="cta" href="say-hi">Say hi</a></div>` : ""}
     </div>
     ${imgs.length ? `<div class="media">${imgs.map(fig).join("")}</div>` : ""}</div>`;
   root.appendChild(sec);

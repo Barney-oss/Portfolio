@@ -33,6 +33,12 @@ body { margin: 0; color: var(--ink); font-family: "Lato", system-ui, sans-serif;
 .facts { display: flex; flex-wrap: wrap; gap: 14px 32px; margin-top: 18px; font-size: 16px; }
 .facts b { display: block; margin-bottom: 6px; font-family: "Antonio", sans-serif; font-weight: 600; font-size: 17px; letter-spacing: .06em; text-transform: uppercase; color: var(--orange-deep); }
 
+.actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+.cta { display: inline-block; padding: .55em 1.5em .5em; border: 2px solid var(--orange-deep); border-radius: 999px; background: var(--orange-deep); color: #fff; font-family: "Antonio", sans-serif; font-weight: 600; font-size: 20px; letter-spacing: .04em; text-decoration: none; transition: transform .25s ease, background .25s ease, color .25s ease; }
+.cta:hover, .cta:focus-visible { transform: translateY(-2px); }
+.cta--ghost { background: transparent; color: var(--orange-deep); }
+.cta--ghost:hover, .cta--ghost:focus-visible { background: var(--orange-deep); color: #fff; }
+
 .media { display: grid; align-content: start; }
 .fig { margin: 0; }
 .fig figcaption { margin-top: 8px; font-size: 13px; opacity: .8; max-width: 56ch; }
