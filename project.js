@@ -226,7 +226,7 @@ chapters.forEach((c, i) => {
   sec.innerHTML = `<div class="chapter__in">
     <div class="text">
       <div class="pill"><img src="assets/chapter-blob.svg" alt="">${c.first ? `<h1>${c.title}</h1>` : `<h2>${c.title}</h2>`}</div>
-      ${[].concat(c.body).map(t => `<p>${t}</p>`).join("")}${facts}${c.first && p.live ? `<div class="actions"><a class="cta cta--ghost" href="${p.live.url}" target="_blank" rel="noopener">${p.live.label} \u2197</a></div>` : ""}${i === p.chapters.length - 1 ? `<div class="actions"><a class="cta" href="say-hi">Say hi</a></div>` : ""}
+      ${[].concat(c.body).map(t => `<p>${t}</p>`).join("")}${facts}${c.first && p.live ? `<div class="actions"><a class="say" href="${p.live.url}" target="_blank" rel="noopener">${p.live.label} <svg class="arr" viewBox="0 0 22 14" width="22" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h19M14 1.5 20 7l-6 5.5"/></svg></a></div>` : ""}${i === p.chapters.length - 1 ? `<div class="actions"><a class="say" href="say-hi">Say hi <svg class="arr" viewBox="0 0 22 14" width="22" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h19M14 1.5 20 7l-6 5.5"/></svg></a></div>` : ""}
     </div>
     ${imgs.length ? `<div class="media">${imgs.map(fig).join("")}</div>` : ""}</div>`;
   root.appendChild(sec);

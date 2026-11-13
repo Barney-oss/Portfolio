@@ -33,11 +33,10 @@ body { margin: 0; color: var(--ink); font-family: "Lato", system-ui, sans-serif;
 .facts { display: flex; flex-wrap: wrap; gap: 14px 32px; margin-top: 18px; font-size: 16px; }
 .facts b { display: block; margin-bottom: 6px; font-family: "Antonio", sans-serif; font-weight: 600; font-size: 17px; letter-spacing: .06em; text-transform: uppercase; color: var(--orange-deep); }
 
-.actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
-.cta { display: inline-block; padding: .55em 1.5em .5em; border: 2px solid var(--orange-deep); border-radius: 999px; background: var(--orange-deep); color: #fff; font-family: "Antonio", sans-serif; font-weight: 600; font-size: 20px; letter-spacing: .04em; text-decoration: none; transition: transform .25s ease, background .25s ease, color .25s ease; }
-.cta:hover, .cta:focus-visible { transform: translateY(-2px); }
-.cta--ghost { background: transparent; color: var(--orange-deep); }
-.cta--ghost:hover, .cta--ghost:focus-visible { background: var(--orange-deep); color: #fff; }
+.actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px 28px; }
+.say { display: inline-flex; align-items: center; gap: 8px; font-family: "Antonio", sans-serif; font-weight: 600; font-size: max(18px, calc(var(--u) * 20)); color: var(--orange-deep); text-decoration: none; }
+.say:hover, .say:focus-visible { color: var(--orange); }
+.chapter--text .actions { justify-content: center; }
 
 .media { display: grid; align-content: start; }
 .fig { margin: 0; }
@@ -96,6 +95,7 @@ body { margin: 0; color: var(--ink); font-family: "Lato", system-ui, sans-serif;
   .fig figcaption { font-size: 12px; }
   .shot, .shot--ph { max-height: 30dvh; }
   .pair { --mh: 30dvh; }
+  .say { font-size: 17px; }
   .pill h1, .pill h2 { white-space: normal; text-align: center; }
   .pill { max-width: 100%; }
   .chapter { padding-right: 48px; }
