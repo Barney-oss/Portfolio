@@ -4,6 +4,21 @@
    ------------------------------------------------------------ */
 const PROJECTS = [
   {
+    slug: "telebirr",
+    title: "telebirr",
+    designedFor: "telebirr users (unofficial concept)",
+    role: "Product designer",
+    type: "A research-based redesign of Ethiopia's most used mobile money app. Built on 132 survey answers and 13 interviews, with a prototype you can try.",
+    side: "assets/left-blob.svg", tint: "60deg", blob: "assets/blob-3.svg",
+    cover: { src: "assets/web-telebirr-overview.webp", alt: "telebirr: Send money, Home and the receipt" },
+    screenLeft: 101,
+    screens: [
+      { src: "assets/card-telebirr-1.webp", alt: "Home" },
+      { src: "assets/card-telebirr-2.webp", alt: "Sending money" },
+      { src: "assets/card-telebirr-3.webp", alt: "Airtime & data" },
+    ],
+  },
+  {
     slug: "agristelle",
     title: "Agristelle",
     designedFor: "Agristelle farm stays",
